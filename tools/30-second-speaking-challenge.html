@@ -235,6 +235,47 @@
         <div id="res-transcript" style="font-size: 16px; color: #4b5563; line-height: 1.5; font-style: italic;"></div>
       </div>
 
+<style>
+  .ef-daily-pill-wrap {
+    display: flex;
+    justify-content: center;
+    margin: 0 0 16px;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .ef-daily-pill-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 18px;
+    background: #fffbeb !important;
+    color: #78350f !important;
+    border: 2px solid #f59e0b;
+    border-radius: 999px;
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    max-width: 100%;
+    box-sizing: border-box;
+    transition: background 0.15s ease, border-color 0.15s ease;
+  }
+
+  .ef-daily-pill-link:hover,
+  .ef-daily-pill-link:focus-visible {
+    background: #fef3c7 !important;
+    border-color: #d97706;
+    color: #451a03 !important;
+  }
+</style>
+
+<div class="ef-daily-pill-wrap">
+  <a id="ef-daily-pill-link" class="ef-daily-pill-link" href="daily-speaking-challenge.html">Tried today's Daily Challenge? Same 30s timer + shareable score card</a>
+</div>
       <div class="action-row">
         <button class="btn-green btn-3d" id="btn-share" style="flex: 1;">📱 Share My Score on WhatsApp</button>
         <button class="btn-outline btn-3d" id="btn-retry" style="flex: 1;">Try Another Topic</button>
