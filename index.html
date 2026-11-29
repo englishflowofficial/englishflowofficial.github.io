@@ -841,6 +841,212 @@
         </div>
       </section>
 
+      <!-- Daily Challenge spotlight (added 2026-11-29) -->
+<style>
+  .ef-daily-spot {
+    margin: 18px auto;
+    box-sizing: border-box;
+  }
+
+  .ef-daily-spot *,
+  .ef-daily-spot *::before,
+  .ef-daily-spot *::after {
+    box-sizing: border-box;
+  }
+
+  .ef-daily-spot-card {
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+    border: 2px solid #f59e0b;
+    border-radius: 20px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 0 #d97706;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 100%;
+    overflow: hidden;
+    font-family: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #1e293b;
+  }
+
+  .ef-daily-spot-body {
+    flex: 1 1 320px;
+    min-width: 0;
+  }
+
+  .ef-daily-spot-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  .ef-daily-spot-day {
+    display: inline-flex;
+    align-items: center;
+    background: #f59e0b;
+    color: #1e1b4b;
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+
+  .ef-daily-spot-date {
+    display: inline-flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #fcd34d;
+    color: #78350f;
+    font-size: 0.8rem;
+    font-weight: 800;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+
+  .ef-daily-spot-heading {
+    margin: 0 0 6px;
+    font-size: clamp(1.25rem, 2.5vw, 1.55rem);
+    font-weight: 900;
+    line-height: 1.2;
+    color: #0f172a;
+  }
+
+  .ef-daily-spot-desc {
+    margin: 0 0 8px;
+    font-size: 0.96rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: #334155;
+  }
+
+  .ef-daily-spot-status {
+    margin: 0;
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: #92400e;
+  }
+
+  .ef-daily-spot-actions {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+  }
+
+  .ef-daily-spot-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 22px;
+    background: #58cc02;
+    color: #ffffff;
+    border-radius: 14px;
+    font-family: inherit;
+    font-size: 0.98rem;
+    font-weight: 900;
+    line-height: 1.2;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 4px 0 #46a302;
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+  }
+
+  .ef-daily-spot-cta:hover {
+    background: #4fb802;
+    color: #ffffff;
+  }
+
+  .ef-daily-spot-cta:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #46a302;
+  }
+
+  @media (max-width: 720px) {
+    .ef-daily-spot-card {
+      flex-direction: column;
+      align-items: stretch;
+      padding: 18px 16px;
+      gap: 14px;
+    }
+
+    .ef-daily-spot-actions {
+      width: 100%;
+    }
+
+    .ef-daily-spot-cta {
+      width: 100%;
+    }
+  }
+</style>
+
+<section class="section-shell ef-daily-spot" aria-labelledby="ef-daily-spot-heading">
+  <div class="ef-daily-spot-card">
+    <div class="ef-daily-spot-body">
+      <div class="ef-daily-spot-meta">
+        <span id="ef-daily-spot-day" class="ef-daily-spot-day">Daily</span>
+        <span id="ef-daily-spot-date" class="ef-daily-spot-date">Today</span>
+      </div>
+      <h2 id="ef-daily-spot-heading" class="ef-daily-spot-heading">Flo's Daily Challenge</h2>
+      <p class="ef-daily-spot-desc">One new 30-second speaking topic every day, free, no sign-up.</p>
+      <p id="ef-daily-spot-status" class="ef-daily-spot-status">New 30s topic live today</p>
+    </div>
+    <div class="ef-daily-spot-actions">
+      <a id="ef-daily-spot-cta" class="ef-daily-spot-cta" href="tools/daily-speaking-challenge.html">Start Today's 30s Challenge</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    'use strict';
+
+    var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var now = new Date();
+    var y = now.getUTCFullYear();
+    var m = now.getUTCMonth();
+    var d = now.getUTCDate();
+    var mm = m + 1 < 10 ? '0' + (m + 1) : String(m + 1);
+    var dd = d < 10 ? '0' + d : String(d);
+    var dateKey = y + '-' + mm + '-' + dd;
+    var dayIndex = Math.floor((Date.UTC(y, m, d) - Date.UTC(2026, 0, 1)) / 86400000);
+    var dayNumber = dayIndex + 1;
+    var formattedDate = d + ' ' + months[m] + ' ' + y;
+
+    var dateEl = document.getElementById('ef-daily-spot-date');
+    var dayEl = document.getElementById('ef-daily-spot-day');
+    var statusEl = document.getElementById('ef-daily-spot-status');
+
+    if (dateEl) {
+      dateEl.textContent = formattedDate;
+    }
+    if (dayEl) {
+      dayEl.textContent = 'Day #' + dayNumber;
+    }
+
+    var bestScore = NaN;
+    try {
+      var raw = window.localStorage.getItem('english_flow_daily_best_' + dateKey);
+      if (raw !== null) {
+        bestScore = parseInt(raw, 10);
+      }
+    } catch (e) {
+      bestScore = NaN;
+    }
+
+    if (statusEl) {
+      if (isFinite(bestScore) && bestScore >= 0 && bestScore <= 100) {
+        statusEl.textContent = "Today's best: " + bestScore + "/100 — beat it";
+      } else {
+        statusEl.textContent = 'New 30s topic live today';
+      }
+    }
+  })();
+</script>
 
       <!-- Quick-launch: highest-retention tools (added 2026-11-10) -->
       <section class="section-shell" aria-labelledby="quick-launch-heading">
