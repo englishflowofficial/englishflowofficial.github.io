@@ -441,6 +441,52 @@
             h1 { font-size: 26px; }
             .subtitle { font-size: 16px; }
         }
+    
+    .cross-links-title {
+      font-size: 1rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 18px 0 10px;
+      text-align: left;
+    }
+
+    .cross-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .cross-card {
+      display: block;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 13px 15px;
+      color: #0f172a;
+      text-align: left;
+      transition: border-color 0.15s ease;
+    }
+
+    .cross-card:hover {
+      border-color: #1cb0f6;
+    }
+
+    .cross-card strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .cross-card span {
+      display: block;
+      font-size: 0.83rem;
+      color: #475569;
+      line-height: 1.45;
+    }
     </style>
 </head>
 <body>
@@ -619,6 +665,18 @@
             <div style="display: flex; gap: 16px; margin-bottom: 24px; flex-wrap: wrap;">
                 <button class="btn btn-blue" style="flex: 1; min-width: 200px;" onclick="shareScore()">Share My Score on WhatsApp</button>
                 <button class="btn btn-outline" style="flex: 1; min-width: 200px;" onclick="resetApp()">Try Again</button>
+            </div>
+
+            <h3 class="cross-links-title">Complete the Full IELTS Speaking Trilogy</h3>
+            <div class="cross-links">
+              <a class="cross-card" href="ielts-speaking-part-1-practice.html">
+                <strong>Warm up with IELTS Part 1 →</strong>
+                <span>Practise rapid-fire personal questions with a 20-second timer and instant feedback.</span>
+              </a>
+              <a class="cross-card" href="ielts-speaking-part-3-practice.html">
+                <strong>Continue to IELTS Part 3 →</strong>
+                <span>Tackle deeper discussion questions with follow-ups, linking-phrase checks, and playback.</span>
+              </a>
             </div>
 
             <!-- Recommended Resources -->
