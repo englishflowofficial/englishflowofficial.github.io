@@ -166,6 +166,52 @@
     .faq-card { background: #fff; border: 2px solid #e5e5e5; border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 3px 0 #e5e5e5; text-align: left; }
     .faq-q { font-size: 15.5px; font-weight: 900; color: #1e1b4b; margin: 0 0 6px; }
     .faq-a { font-size: 14px; font-weight: 700; color: #475569; line-height: 1.6; margin: 0; }
+  
+    .cross-links-title {
+      font-size: 1rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 18px 0 10px;
+      text-align: left;
+    }
+
+    .cross-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .cross-card {
+      display: block;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 13px 15px;
+      color: #0f172a;
+      text-align: left;
+      transition: border-color 0.15s ease;
+    }
+
+    .cross-card:hover {
+      border-color: #1cb0f6;
+    }
+
+    .cross-card strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .cross-card span {
+      display: block;
+      font-size: 0.83rem;
+      color: #475569;
+      line-height: 1.45;
+    }
   </style>
 </head>
 <body>
@@ -430,6 +476,18 @@
       <button type="button" class="btn-3d btn-slate" onclick="backToPickScene()">
         🖼️ Pick Another Scene
       </button>
+    </div>
+
+    <h3 class="cross-links-title">Keep Practising Your Speaking</h3>
+    <div class="cross-links">
+      <a class="cross-card" href="english-read-aloud-practice.html">
+        <strong>Read Aloud Practice →</strong>
+        <span>Skim a short passage, read it aloud clearly, and check your word accuracy, pace, and pauses.</span>
+      </a>
+      <a class="cross-card" href="repeat-sentence-speaking-practice.html">
+        <strong>Repeat the Sentence →</strong>
+        <span>Hear a sentence once with the text hidden, repeat it aloud, and check your word accuracy.</span>
+      </a>
     </div>
 
     <!-- Recommended English Resources Card -->
