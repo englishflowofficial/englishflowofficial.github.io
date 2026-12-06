@@ -131,6 +131,51 @@
 
     .pause-pill { display: inline-flex; align-items: center; gap: 6px; background: #e0f2fe; color: #0369a1; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 800; }
     .pause-active { background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+  .cross-links-title {
+      font-size: 1rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 18px 0 10px;
+      text-align: left;
+    }
+
+    .cross-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .cross-card {
+      display: block;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 13px 15px;
+      color: #0f172a;
+      text-align: left;
+      transition: border-color 0.15s ease;
+    }
+
+    .cross-card:hover {
+      border-color: #1cb0f6;
+    }
+
+    .cross-card strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .cross-card span {
+      display: block;
+      font-size: 0.83rem;
+      color: #475569;
+      line-height: 1.45;
+    }
   </style>
 </head>
 <body>
@@ -316,6 +361,12 @@
       <button type="button" class="btn-3d btn-blue" onclick="restartSession()">
         🔄 Try Again
       </button>
+    </div>
+
+    <h3 class="cross-links-title">Keep Checking Your Delivery</h3>
+    <div class="cross-links">
+      <a class="cross-card" href="speaking-speed-test-wpm.html"><strong>Speaking Speed Test (WPM) →</strong><span>Measure your words-per-minute pace in real time and compare it to a clear conversational target.</span></a>
+      <a class="cross-card" href="60-second-fluency-score-test.html"><strong>60-Second Fluency Score Test →</strong><span>Speak for one minute on a fresh prompt to check your pace, fillers, and pauses together.</span></a>
     </div>
 
     <!-- Recommended Resources Card -->
