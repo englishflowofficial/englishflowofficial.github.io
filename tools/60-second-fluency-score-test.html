@@ -265,6 +265,51 @@
             font-weight: 800;
             text-decoration: none;
         }
+    .cross-links-title {
+      font-size: 1rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin: 18px 0 10px;
+      text-align: left;
+    }
+
+    .cross-links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .cross-card {
+      display: block;
+      text-decoration: none;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 13px 15px;
+      color: #0f172a;
+      text-align: left;
+      transition: border-color 0.15s ease;
+    }
+
+    .cross-card:hover {
+      border-color: #1cb0f6;
+    }
+
+    .cross-card strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 900;
+      color: #0f172a;
+      margin-bottom: 3px;
+    }
+
+    .cross-card span {
+      display: block;
+      font-size: 0.83rem;
+      color: #475569;
+      line-height: 1.45;
+    }
     </style>
 
     <script type="application/ld+json">
@@ -457,6 +502,12 @@
                 <div class="action-buttons">
                     <button class="btn-3d btn-green" id="btn-share-whatsapp" style="padding: 12px;">Share My Score on WhatsApp</button>
                     <button class="btn-3d btn-blue" id="btn-try-again" style="padding: 12px;">Try Another Topic</button>
+                </div>
+
+                <h3 class="cross-links-title">Keep Building Your Fluency</h3>
+                <div class="cross-links">
+                  <a class="cross-card" href="daily-speaking-challenge.html"><strong>Try Today's Daily Challenge →</strong><span>Speak for 30 seconds on today's global topic, get a practice estimate, and share your score card.</span></a>
+                  <a class="cross-card" href="filler-word-counter.html"><strong>Filler Word Counter →</strong><span>Track um, uh, like, and other filler words live while you speak to clean up your delivery.</span></a>
                 </div>
 
                 <div class="resource-card" style="margin-top: 30px;">
