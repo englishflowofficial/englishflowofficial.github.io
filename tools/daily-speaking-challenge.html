@@ -1578,19 +1578,23 @@
           wordsPts = Math.max(0, Math.round(40 - (words - 90) * 0.5));
         }
 
-        // WPM: 20 pts (120-160 full; guard < 5s or typed mode)
+        // WPM: 20 pts (120-160 full; guard non-finite, < 5s, or 0 words)
         var wpmNum = null;
         var wpmDisplay = '—';
         var wpmPts = 0;
-        if (!typedMode && elapsedSec >= 5 && words > 0) {
-          wpmNum = Math.round((words / elapsedSec) * 60);
-          wpmDisplay = String(wpmNum);
-          if (wpmNum >= 120 && wpmNum <= 160) {
-            wpmPts = 20;
-          } else if (wpmNum < 120) {
-            wpmPts = Math.max(0, Math.round(20 - (120 - wpmNum) * 0.25));
-          } else {
-            wpmPts = Math.max(0, Math.round(20 - (wpmNum - 160) * 0.25));
+        var safeWords = Number(words);
+        var safeElapsed = Number(elapsedSec);
+        if (isFinite(safeWords) && isFinite(safeElapsed) && safeElapsed >= 5 && safeWords > 0) {
+          wpmNum = Math.round((safeWords / safeElapsed) * 60);
+          if (isFinite(wpmNum)) {
+            wpmDisplay = String(wpmNum);
+            if (wpmNum >= 120 && wpmNum <= 160) {
+              wpmPts = 20;
+            } else if (wpmNum < 120) {
+              wpmPts = Math.max(0, Math.round(20 - (120 - wpmNum) * 0.25));
+            } else {
+              wpmPts = Math.max(0, Math.round(20 - (wpmNum - 160) * 0.25));
+            }
           }
         }
 
