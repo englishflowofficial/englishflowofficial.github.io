@@ -212,6 +212,9 @@
             margin: 0 auto;
             padding: 24px 16px 40px;
         }
+        main.container > section { max-width:760px; margin:36px auto !important; padding:0 16px; box-sizing:border-box; text-align:left; }
+        main.container > section .q-card, main.container > section .q-card li, main.container > section .notice-box { text-align:left; }
+        main.container > section .q-card li { line-height:1.55; }
         .q-card {
             border: 2px solid #e5e5e5;
             border-radius: 20px;
@@ -310,6 +313,12 @@
       color: #475569;
       line-height: 1.45;
     }
+        .gp-header { background:#fff; border-bottom:1px solid #e2e8f0; }
+        .gp-header-inner.container { max-width:960px; margin:0 auto; padding:10px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:nowrap; }
+        .gp-nav { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+        .gp-brand { display:inline-flex; align-items:center; gap:7px; font-weight:900; font-size:1rem; color:#0f172a; text-decoration:none; white-space:nowrap; }
+        .gp-brand-dot { width:10px; height:10px; border-radius:50%; background:#58cc02; display:inline-block; }
+        .gp-stats { display:flex; align-items:center; gap:8px; margin-left:auto; flex-shrink:0; }
     </style>
 
     <script type="application/ld+json">
@@ -369,6 +378,7 @@
     <header class="gp-header">
         <div class="gp-header-inner container">
             <div class="gp-nav">
+                <a href="../index.html" class="gp-brand"><span class="gp-brand-dot" aria-hidden="true"></span>English Flow</a>
                 <a href="../index.html" class="gp-back-btn" aria-label="Back to Home">
                     <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
                 </a>
