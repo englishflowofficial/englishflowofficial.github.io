@@ -621,7 +621,7 @@
 
     .typed-input {
       width: 100%;
-      min-height: 76px;
+      min-height: 132px;
       padding: 9px 11px;
       font-family: inherit;
       font-size: 0.95rem;
@@ -861,11 +861,7 @@
       border-color: var(--ef-blue);
     }
 
-    .cross-card strong {
-      display: block;
-      font-size: 0.93rem;
-      margin-bottom: 2px;
-    }
+    .cross-links .cross-card strong { display:block; font-size:0.93rem; font-weight:900; color:#0f172a; margin:0 0 3px; padding:0; background:transparent; border:none; border-radius:0; box-shadow:none; }
 
     .cross-card span {
       font-size: 0.82rem;
@@ -1743,6 +1739,7 @@
         micPill.textContent = '⌨️ Typed Mode (30s)';
         micPill.className = 'mic-pill info';
         waveformBarsWrap.setAttribute('hidden', '');
+        liveTranscriptBox.setAttribute('hidden', '');
         typedWrap.removeAttribute('hidden');
         btnSwitchTyped.setAttribute('hidden', '');
 
@@ -1790,6 +1787,7 @@
         liveTopicPrompt.textContent = currentTopic.prompt;
 
         typedInput.value = '';
+        liveTranscriptBox.removeAttribute('hidden');
         typedWrap.setAttribute('hidden', '');
         shortAttemptBox.setAttribute('hidden', '');
         btnStop.disabled = false;
