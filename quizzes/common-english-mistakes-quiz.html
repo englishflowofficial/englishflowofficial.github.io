@@ -167,7 +167,7 @@ function renderQ(){
   const cs=document.getElementById('cheat-sheet-content'); if(cs) cs.hidden=true;
   const box=document.getElementById('quiz'); box.innerHTML='';
   document.getElementById('counter').textContent=(idx+1)+' / '+QUESTIONS.length;
-  document.getElementById('progress').style.width=(idx/QUESTIONS.length*100)+'%';
+  document.getElementById('progress').style.width=((idx+1)/QUESTIONS.length*100)+'%';
   const item=QUESTIONS[idx];
   const order=shuffleArray(item.opts.map((_,i)=>i)); const opts=order.map(i=>item.opts[i]); const sh={q:item.q,opts:opts,a:order.indexOf(item.a),tip:item.tip};
   const card=document.createElement('div'); card.className='q-card';
