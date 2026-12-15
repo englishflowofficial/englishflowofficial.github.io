@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:13:39.766359Z",
+  "generated_at": "2026-12-15T22:25:04.434474Z",
   "site": "https://englishflowofficial.github.io/",
   "sitemap_submit": {
     "url": "https://englishflowofficial.github.io/sitemap.xml",
@@ -8,7 +8,7 @@
   "sitemaps": [
     {
       "path": "https://englishflowofficial.github.io/sitemap.xml",
-      "lastSubmitted": "2026-12-14T18:13:39.913Z",
+      "lastSubmitted": "2026-12-15T22:25:04.654Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "warnings": "0",
@@ -16,28 +16,28 @@
     }
   ],
   "search_analytics_28d": {
-    "startDate": "2026-11-16",
-    "endDate": "2026-12-14",
+    "startDate": "2026-11-17",
+    "endDate": "2026-12-15",
     "rows": [
-      {
-        "keys": [
-          "english flow",
-          "https://englishflowofficial.github.io/"
-        ],
-        "clicks": 5,
-        "impressions": 659,
-        "ctr": 0.007587253414264037,
-        "position": 6.825493171471927
-      },
       {
         "keys": [
           "english flow бесплатно",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 5,
-        "impressions": 81,
-        "ctr": 0.06172839506172839,
-        "position": 5.469135802469136
+        "clicks": 8,
+        "impressions": 95,
+        "ctr": 0.08421052631578947,
+        "position": 5.189473684210526
+      },
+      {
+        "keys": [
+          "english flow",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 6,
+        "impressions": 701,
+        "ctr": 0.008559201141226819,
+        "position": 6.835948644793152
       },
       {
         "keys": [
@@ -45,9 +45,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 1,
-        "impressions": 33,
-        "ctr": 0.030303030303030304,
-        "position": 7.363636363636363
+        "impressions": 36,
+        "ctr": 0.027777777777777776,
+        "position": 7.333333333333333
       },
       {
         "keys": [
@@ -55,9 +55,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 1,
-        "impressions": 34,
-        "ctr": 0.029411764705882353,
-        "position": 6.5
+        "impressions": 33,
+        "ctr": 0.030303030303030304,
+        "position": 6.181818181818182
       },
       {
         "keys": [
@@ -95,9 +95,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 17,
         "ctr": 0,
-        "position": 7
+        "position": 6.882352941176471
       },
       {
         "keys": [
@@ -105,9 +105,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 6.666666666666667
+        "position": 6.857142857142857
       },
       {
         "keys": [
@@ -115,9 +115,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 10,
         "ctr": 0,
-        "position": 7.888888888888889
+        "position": 7.7
       },
       {
         "keys": [
@@ -125,9 +125,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 24,
         "ctr": 0,
-        "position": 6.7894736842105265
+        "position": 6.833333333333333
       },
       {
         "keys": [
@@ -135,9 +135,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 8.166666666666668
+        "position": 7.857142857142857
       },
       {
         "keys": [
@@ -145,9 +145,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 16,
         "ctr": 0,
-        "position": 10.1
+        "position": 9.375
       },
       {
         "keys": [
