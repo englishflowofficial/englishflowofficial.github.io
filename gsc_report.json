@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:25:04.434474Z",
+  "generated_at": "2026-12-16T13:51:02.742151Z",
   "site": "https://englishflowofficial.github.io/",
   "sitemap_submit": {
     "url": "https://englishflowofficial.github.io/sitemap.xml",
@@ -8,7 +8,7 @@
   "sitemaps": [
     {
       "path": "https://englishflowofficial.github.io/sitemap.xml",
-      "lastSubmitted": "2026-12-15T22:25:04.654Z",
+      "lastSubmitted": "2026-12-16T13:51:02.943Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "warnings": "0",
@@ -16,28 +16,28 @@
     }
   ],
   "search_analytics_28d": {
-    "startDate": "2026-11-17",
-    "endDate": "2026-12-15",
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-16",
     "rows": [
-      {
-        "keys": [
-          "english flow бесплатно",
-          "https://englishflowofficial.github.io/"
-        ],
-        "clicks": 8,
-        "impressions": 95,
-        "ctr": 0.08421052631578947,
-        "position": 5.189473684210526
-      },
       {
         "keys": [
           "english flow",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 6,
-        "impressions": 701,
-        "ctr": 0.008559201141226819,
-        "position": 6.835948644793152
+        "clicks": 9,
+        "impressions": 733,
+        "ctr": 0.01227830832196453,
+        "position": 6.867667121418827
+      },
+      {
+        "keys": [
+          "english flow бесплатно",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 9,
+        "impressions": 99,
+        "ctr": 0.09090909090909091,
+        "position": 5.0606060606060606
       },
       {
         "keys": [
@@ -45,19 +45,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 1,
-        "impressions": 36,
-        "ctr": 0.027777777777777776,
-        "position": 7.333333333333333
-      },
-      {
-        "keys": [
-          "english flow online",
-          "https://englishflowofficial.github.io/"
-        ],
-        "clicks": 1,
-        "impressions": 33,
-        "ctr": 0.030303030303030304,
-        "position": 6.181818181818182
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 7.15
       },
       {
         "keys": [
@@ -91,13 +81,23 @@
       },
       {
         "keys": [
+          "english flow online",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 6.171428571428572
+      },
+      {
+        "keys": [
           "english flow сайт",
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 18,
         "ctr": 0,
-        "position": 6.882352941176471
+        "position": 6.777777777777778
       },
       {
         "keys": [
@@ -125,9 +125,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 35,
         "ctr": 0,
-        "position": 6.833333333333333
+        "position": 6.485714285714286
       },
       {
         "keys": [
@@ -135,9 +135,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 7.857142857142857
+        "position": 7.5
       },
       {
         "keys": [
@@ -145,9 +145,19 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 24,
         "ctr": 0,
-        "position": 9.375
+        "position": 11.75
+      },
+      {
+        "keys": [
+          "github english speaking",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
       },
       {
         "keys": [
@@ -162,6 +172,16 @@
       {
         "keys": [
           "the english flow",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "keys": [
+          "безплатно",
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
