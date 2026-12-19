@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:59:42.929601Z",
+  "generated_at": "2026-12-19T08:47:32.444827Z",
   "site": "https://englishflowofficial.github.io/",
   "sitemap_submit": {
     "url": "https://englishflowofficial.github.io/sitemap.xml",
@@ -8,7 +8,7 @@
   "sitemaps": [
     {
       "path": "https://englishflowofficial.github.io/sitemap.xml",
-      "lastSubmitted": "2026-12-18T08:59:43.125Z",
+      "lastSubmitted": "2026-12-19T08:47:32.590Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "warnings": "0",
@@ -16,28 +16,28 @@
     }
   ],
   "search_analytics_28d": {
-    "startDate": "2026-11-20",
-    "endDate": "2026-12-18",
+    "startDate": "2026-11-21",
+    "endDate": "2026-12-19",
     "rows": [
       {
         "keys": [
           "english flow",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 12,
-        "impressions": 818,
-        "ctr": 0.014669926650366748,
-        "position": 6.82518337408313
+        "clicks": 13,
+        "impressions": 817,
+        "ctr": 0.01591187270501836,
+        "position": 6.8249694002447985
       },
       {
         "keys": [
           "english flow бесплатно",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 9,
-        "impressions": 112,
-        "ctr": 0.08035714285714286,
-        "position": 5.017857142857143
+        "clicks": 10,
+        "impressions": 117,
+        "ctr": 0.08547008547008547,
+        "position": 4.982905982905983
       },
       {
         "keys": [
@@ -45,9 +45,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 1,
-        "impressions": 43,
-        "ctr": 0.023255813953488372,
-        "position": 7.1395348837209305
+        "impressions": 46,
+        "ctr": 0.021739130434782608,
+        "position": 7.108695652173913
       },
       {
         "keys": [
@@ -55,9 +55,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 1,
-        "impressions": 16,
-        "ctr": 0.0625,
-        "position": 7
+        "impressions": 17,
+        "ctr": 0.058823529411764705,
+        "position": 7.235294117647059
       },
       {
         "keys": [
@@ -81,13 +81,23 @@
       },
       {
         "keys": [
+          "english flo",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 4
+      },
+      {
+        "keys": [
           "english flow online",
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 37,
+        "impressions": 35,
         "ctr": 0,
-        "position": 5.945945945945946
+        "position": 6
       },
       {
         "keys": [
@@ -115,9 +125,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 11,
         "ctr": 0,
-        "position": 7.7
+        "position": 7.636363636363637
       },
       {
         "keys": [
@@ -125,9 +135,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 46,
+        "impressions": 50,
         "ctr": 0,
-        "position": 6
+        "position": 6.04
       },
       {
         "keys": [
@@ -135,9 +145,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 7.4
+        "position": 8.25
       },
       {
         "keys": [
@@ -145,9 +155,39 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 35,
+        "impressions": 38,
         "ctr": 0,
-        "position": 11
+        "position": 10.868421052631579
+      },
+      {
+        "keys": [
+          "flow linguistics online",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "flow neologism online",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": [
+          "flow לימוד אנגלית",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 12
       },
       {
         "keys": [
@@ -195,9 +235,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 8,
         "ctr": 0,
-        "position": 8.4
+        "position": 8.25
       },
       {
         "keys": [
@@ -225,9 +265,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 4
+        "position": 8.333333333333332
       }
     ]
   }
