@@ -50,15 +50,26 @@
             color: var(--text-main);
             background-color: #f7f7f7;
             margin: 0;
-            padding: 20px 16px;
-            display: flex;
-            justify-content: center;
+            padding: 0;
             line-height: 1.5;
         }
+        .ef-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e2e8f0}
+        .ef-header-inner{width:100%;max-width:960px;margin:0 auto;padding:10px 16px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+        .ef-header-left{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+        .ef-brand{display:inline-flex;align-items:center;gap:7px;font-weight:900;font-size:1rem;color:#0f172a;text-decoration:none;white-space:nowrap}
+        .ef-brand-dot{width:10px;height:10px;border-radius:50%;background:#58cc02;display:inline-block}
+        .ef-nav{display:flex;gap:14px;font-weight:800;font-size:14px}
+        .ef-nav a{color:#475569;text-decoration:none}
+        .ef-nav a:hover{color:#0f172a}
+        .ef-stats{margin-left:auto;display:flex;align-items:center;gap:8px;flex-shrink:0}
+        .ef-stat{border:2px solid #e2e8f0;border-radius:999px;padding:4px 12px;font-weight:900;font-size:14px;background:#fff;color:#0f172a}
+        .btn-3d.btn-amber{background:#f59e0b !important;border-color:#d97706 !important;box-shadow:0 4px 0 #d97706 !important;color:#fff !important}
+        .btn-3d.btn-amber:hover{background:#d97706 !important}
 
         .container {
-            width: 100%;
+            width: calc(100% - 32px);
             max-width: 760px;
+            margin: 24px auto;
             background: var(--bg);
             border-radius: 24px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.05);
@@ -434,17 +445,20 @@
 </head>
 <body>
 
+<header class="ef-header">
+    <div class="ef-header-inner">
+        <div class="ef-header-left">
+            <a class="ef-brand" href="../index.html"><span class="ef-brand-dot" aria-hidden="true"></span>English Flow</a>
+            <nav class="ef-nav"><a href="../index.html">Home</a><a href="../game-practice.html">Practice</a><a href="../tenses.html">Tenses</a><a href="../index.html#voice-tools">Voice Tools</a></nav>
+        </div>
+        <div class="ef-stats"><span class="ef-stat">🔥 <span id="ui-streak">0</span></span><span class="ef-stat">⚡ <span id="ui-xp">0</span> XP</span></div>
+    </div>
+</header>
 <div class="container">
     <header>
-        <a href="../index.html" class="home-link">🌐 English Flow</a> <a href="../index.html#voice-tools" class="home-link">Voice Tools</a>
         <h1>Speaking Speed Test</h1>
         <p class="subhead">How fast do you talk? Find your words-per-minute in 30 seconds.</p>
     </header>
-
-    <div class="streak-header">
-        <div class="streak-val">🔥 <span id="ui-streak">0</span> Day Streak</div>
-        <div class="xp-val">💎 <span id="ui-xp">0</span> XP</div>
-    </div>
 
     <!-- START SCREEN -->
     <div id="start-screen" class="card">
@@ -543,7 +557,7 @@
     <div class="card card-yellow">
         <h2 style="margin-top:0;">📚 Recommended English Resources</h2>
         <p style="font-weight: 700;">Take your fluency further with the 30-Day Speaking Blueprint.</p>
-        <a onclick="if(window.gtag)gtag('event','workbook_download',{page_path:location.pathname})" href="https://topmate.io/speak_english_with_confidence/2324225" target="_blank" class="btn-3d" style="font-size: 16px; padding: 12px; max-width: 100%;">Get the 30-Day Speaking Workbook ($) →</a>
+        <a onclick="if(window.gtag)gtag('event','workbook_download',{page_path:location.pathname})" href="https://topmate.io/speak_english_with_confidence/2324225" target="_blank" class="btn-3d btn-amber" style="font-size: 16px; padding: 12px; max-width: 100%;">Get the 30-Day Speaking Workbook ($) →</a>
         <ul class="resources-list">
             <li>🔗 <a onclick="if(window.gtag)gtag('event','workbook_download',{page_path:location.pathname})" href="../30-day-english-flow-workbook.pdf" target="_blank">Free Preview: 30-Day Workbook (PDF)</a></li>
             <li>🔗 <a onclick="if(window.gtag)gtag('event','resource_cta_click',{page_path:location.pathname})" href="../resources.html">More Free Tools & Resources</a></li>
@@ -969,5 +983,6 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
 <script src="../ef-analytics.js" defer></script>
+<footer style="text-align: center; padding: 20px; color: #777; margin-top: 40px; border-top: 2px solid #e5e5e5;"><p>© 2026 English Flow. All rights reserved.</p></footer>
 </body>
 </html>
