@@ -176,19 +176,26 @@
       color: #475569;
       line-height: 1.45;
     }
-  </style>
+  .gp-header { display:block; padding:0; background:#fff; border-bottom:1px solid #e2e8f0; }
+.gp-header-inner { width:100%; max-width:960px; margin:0 auto; padding:10px 16px; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+.gp-header-left { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+.gp-brand { display:inline-flex; align-items:center; gap:7px; font-weight:900; font-size:1rem; color:#0f172a; text-decoration:none; white-space:nowrap; }
+.gp-brand-dot { width:10px; height:10px; border-radius:50%; background:#58cc02; display:inline-block; }
+.gp-stats { margin-left:auto; display:flex; align-items:center; gap:8px; flex-shrink:0; }
+</style>
 </head>
 <body>
 <header class="gp-header">
-<a class="gp-brand" href="../index.html">🦉 English <b>Flow</b></a>
+<div class="gp-header-inner">
+<div class="gp-header-left">
+<a class="gp-brand" href="../index.html"><span class="gp-brand-dot" aria-hidden="true"></span>English Flow</a>
 <nav class="gp-nav"><a href="../index.html">Home</a><a href="../game-practice.html">Practice</a><a href="../tenses.html">Tenses</a><a href="../index.html#voice-tools">Voice Tools</a></nav>
+</div>
 <div class="gp-stats"><span class="gp-stat streak">🔥 <b id="st-streak">0</b></span><span class="gp-stat xp">⚡ <b id="st-xp">0</b></span></div>
+</div>
 </header>
 
 <main class="quiz-wrap">
-  <div style="text-align: left; margin-bottom: 8px;">
-    <a href="../index.html" style="font-weight: 800; font-size: 13px; color: #1cb0f6; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">🌐 English Flow</a>
-  </div>
   <h1 style="font-size: 30px; font-weight: 1000; margin: 0 0 6px; color: #1e1b4b;">Free Filler Word Counter — Um, Uh &amp; Pause Detector</h1>
   <p style="color: #64748b; font-weight: 700; margin: 0 0 16px; font-size: 15px;">Track your vocal clarity live. Count fillers, measure pauses, and achieve an executive speech flow.</p>
 
@@ -426,6 +433,7 @@
     <a href="../index.html" style="color: #64748b; text-decoration: none;">← Back to English Flow Home</a>
   </footer>
 </main>
+<footer style="text-align: center; padding: 20px; color: #777; margin-top: 40px; border-top: 2px solid #e5e5e5;"><p>© 2026 English Flow. All rights reserved.</p></footer>
 
 <script>
   // EXACT FILLER LIST (case-insensitive, word-boundary matched; 'so' is not counted)
