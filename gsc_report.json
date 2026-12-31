@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:07:28.613666Z",
+  "generated_at": "2026-12-31T09:58:56.754813Z",
   "site": "https://englishflowofficial.github.io/",
   "sitemap_submit": {
     "url": "https://englishflowofficial.github.io/sitemap.xml",
@@ -8,7 +8,7 @@
   "sitemaps": [
     {
       "path": "https://englishflowofficial.github.io/sitemap.xml",
-      "lastSubmitted": "2026-12-30T10:07:28.845Z",
+      "lastSubmitted": "2026-12-31T09:58:56.980Z",
       "isPending": true,
       "isSitemapsIndex": false,
       "warnings": "0",
@@ -16,28 +16,28 @@
     }
   ],
   "search_analytics_28d": {
-    "startDate": "2026-12-02",
-    "endDate": "2026-12-30",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-31",
     "rows": [
       {
         "keys": [
           "english flow",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 23,
-        "impressions": 1211,
-        "ctr": 0.018992568125516102,
-        "position": 7.018992568125516
+        "clicks": 26,
+        "impressions": 1279,
+        "ctr": 0.020328381548084442,
+        "position": 6.971853010164191
       },
       {
         "keys": [
           "english flow бесплатно",
           "https://englishflowofficial.github.io/"
         ],
-        "clicks": 17,
-        "impressions": 221,
-        "ctr": 0.07692307692307693,
-        "position": 4.271493212669683
+        "clicks": 19,
+        "impressions": 228,
+        "ctr": 0.08333333333333333,
+        "position": 4.254385964912281
       },
       {
         "keys": [
@@ -125,9 +125,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 6.8
+        "position": 6
       },
       {
         "keys": [
@@ -135,9 +135,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 57,
+        "impressions": 62,
         "ctr": 0,
-        "position": 7.666666666666667
+        "position": 7.629032258064516
       },
       {
         "keys": [
@@ -145,9 +145,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 44,
+        "impressions": 46,
         "ctr": 0,
-        "position": 5.295454545454546
+        "position": 5.282608695652174
       },
       {
         "keys": [
@@ -155,9 +155,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 6
+        "position": 8
       },
       {
         "keys": [
@@ -165,9 +165,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 48,
         "ctr": 0,
-        "position": 5.675
+        "position": 5.645833333333333
       },
       {
         "keys": [
@@ -185,9 +185,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "ctr": 0,
-        "position": 6
+        "position": 6.285714285714286
       },
       {
         "keys": [
@@ -205,9 +205,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 113,
+        "impressions": 123,
         "ctr": 0,
-        "position": 6.584070796460177
+        "position": 6.609756097560975
       },
       {
         "keys": [
@@ -215,9 +215,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 19,
         "ctr": 0,
-        "position": 4.944444444444445
+        "position": 4.105263157894736
       },
       {
         "keys": [
@@ -235,9 +235,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 60,
+        "impressions": 62,
         "ctr": 0,
-        "position": 9.983333333333333
+        "position": 9.903225806451612
       },
       {
         "keys": [
@@ -258,6 +258,16 @@
         "impressions": 2,
         "ctr": 0,
         "position": 1
+      },
+      {
+        "keys": [
+          "flow ingles",
+          "https://englishflowofficial.github.io/"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 11
       },
       {
         "keys": [
@@ -325,9 +335,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 12
+        "position": 15
       },
       {
         "keys": [
@@ -395,9 +405,9 @@
           "https://englishflowofficial.github.io/"
         ],
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0,
-        "position": 8.571428571428571
+        "position": 8.875
       },
       {
         "keys": [
