@@ -41,7 +41,7 @@
       "price": 0,
       "priceCurrency": "USD"
     },
-    "description": "Real-time speech filler word counter and pause detector: speak into your microphone to count um, uh, like, basically, actually, you know, and erm with live transcript highlighting and fluency scoring.",
+    "description": "Real-time speech filler word counter and pause detector: speak into your microphone to count 20 common fillers (um, uh, er, erm, like, basically, actually, literally, you know, i mean, sort of, kind of and more) with live transcript highlighting and fluency scoring.",
     "provider": {
       "@type": "Organization",
       "name": "English Flow",
@@ -59,7 +59,7 @@
         "name": "How does the Filler Word Counter detect and count filler words?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The tool uses your browser's Web Speech API to transcribe your speech live, pattern-matching against common conversational fillers: 'um', 'uh', 'like', 'basically', 'actually', 'you know', and 'erm'. Each instance is highlighted on screen and tallied in real time."
+          "text": "The tool uses your browser's Web Speech API to transcribe your speech live, pattern-matching against 20 common conversational fillers: 'um', 'uh', 'er', 'erm', 'ah', 'eh', 'hmm', 'like', 'basically', 'actually', 'literally', 'honestly', 'obviously', 'anyway', 'well', 'you know', 'i mean', 'sort of', 'kind of' and 'at the end of the day', plus elongated recognition variants like 'ummm' and 'uhhh'. Each instance is highlighted on screen and tallied in real time."
         }
       },
       {
@@ -210,18 +210,31 @@
         Speak naturally for 60 seconds about any topic, work update, or presentation.
       </p>
       <p style="font-size: 14px; font-weight: 700; color: #64748b; margin: 0;">
-        Flo listens in real time, highlights filler words (<em>um, uh, like, basically, actually, you know, erm</em>), and detects silent pauses.
+        Flo listens in real time, highlights 20 filler words (<em>um, uh, er, erm, like, basically, actually, literally, you know, i mean, sort of, kind of</em> and more), and detects silent pauses.
       </p>
     </div>
 
     <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px;">
       <span class="filler-chip">um</span>
       <span class="filler-chip">uh</span>
+      <span class="filler-chip">er</span>
+      <span class="filler-chip">erm</span>
+      <span class="filler-chip">ah</span>
+      <span class="filler-chip">eh</span>
+      <span class="filler-chip">hmm</span>
       <span class="filler-chip">like</span>
       <span class="filler-chip">basically</span>
       <span class="filler-chip">actually</span>
+      <span class="filler-chip">literally</span>
+      <span class="filler-chip">honestly</span>
+      <span class="filler-chip">obviously</span>
+      <span class="filler-chip">anyway</span>
+      <span class="filler-chip">well</span>
       <span class="filler-chip">you know</span>
-      <span class="filler-chip">erm</span>
+      <span class="filler-chip">i mean</span>
+      <span class="filler-chip">sort of</span>
+      <span class="filler-chip">kind of</span>
+      <span class="filler-chip">at the end of the day</span>
     </div>
 
     <div class="action-row">
@@ -253,11 +266,24 @@
     <div class="filler-chips-row" id="live-chips-container">
       <span class="filler-chip" id="chip-um">um ×0</span>
       <span class="filler-chip" id="chip-uh">uh ×0</span>
+      <span class="filler-chip" id="chip-er">er ×0</span>
+      <span class="filler-chip" id="chip-erm">erm ×0</span>
+      <span class="filler-chip" id="chip-ah">ah ×0</span>
+      <span class="filler-chip" id="chip-eh">eh ×0</span>
+      <span class="filler-chip" id="chip-hmm">hmm ×0</span>
       <span class="filler-chip" id="chip-like">like ×0</span>
       <span class="filler-chip" id="chip-basically">basically ×0</span>
       <span class="filler-chip" id="chip-actually">actually ×0</span>
+      <span class="filler-chip" id="chip-literally">literally ×0</span>
+      <span class="filler-chip" id="chip-honestly">honestly ×0</span>
+      <span class="filler-chip" id="chip-obviously">obviously ×0</span>
+      <span class="filler-chip" id="chip-anyway">anyway ×0</span>
+      <span class="filler-chip" id="chip-well">well ×0</span>
       <span class="filler-chip" id="chip-you-know">you know ×0</span>
-      <span class="filler-chip" id="chip-erm">erm ×0</span>
+      <span class="filler-chip" id="chip-i-mean">i mean ×0</span>
+      <span class="filler-chip" id="chip-sort-of">sort of ×0</span>
+      <span class="filler-chip" id="chip-kind-of">kind of ×0</span>
+      <span class="filler-chip" id="chip-at-the-end-of-the-day">at the end of the day ×0</span>
     </div>
 
     <div class="metrics-grid">
@@ -413,7 +439,7 @@
     <h2 style="font-size: 22px; font-weight: 1000; color: #1e1b4b; text-align: left; margin-bottom: 16px;">Frequently Asked Questions</h2>
     <div style="background: #fff; border: 2px solid #e5e5e5; border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 3px 0 #e5e5e5; text-align: left;">
       <h3 style="font-size: 16px; font-weight: 900; color: #1e1b4b; margin: 0 0 6px;">How does the Filler Word Counter detect and count filler words?</h3>
-      <p style="font-size: 14px; font-weight: 700; color: #475569; line-height: 1.6; margin: 0;">The tool uses your browser's Web Speech API to transcribe your speech live, pattern-matching against common conversational fillers: 'um', 'uh', 'like', 'basically', 'actually', 'you know', and 'erm'. Each instance is highlighted on screen and tallied in real time.</p>
+      <p style="font-size: 14px; font-weight: 700; color: #475569; line-height: 1.6; margin: 0;">The tool uses your browser's Web Speech API to transcribe your speech live, pattern-matching against 20 common conversational fillers: 'um', 'uh', 'er', 'erm', 'ah', 'eh', 'hmm', 'like', 'basically', 'actually', 'literally', 'honestly', 'obviously', 'anyway', 'well', 'you know', 'i mean', 'sort of', 'kind of' and 'at the end of the day', plus elongated recognition variants like 'ummm' and 'uhhh'. Each instance is highlighted on screen and tallied in real time.</p>
     </div>
     <div style="background: #fff; border: 2px solid #e5e5e5; border-radius: 16px; padding: 16px 20px; margin-bottom: 12px; box-shadow: 0 3px 0 #e5e5e5; text-align: left;">
       <h3 style="font-size: 16px; font-weight: 900; color: #1e1b4b; margin: 0 0 6px;">Which web browsers support microphone speech recognition?</h3>
@@ -450,9 +476,42 @@
 <footer style="text-align: center; padding: 20px; color: #777; margin-top: 40px; border-top: 2px solid #e5e5e5;"><p>© 2026 English Flow. All rights reserved.</p></footer>
 
 <script>
-  // EXACT FILLER LIST (case-insensitive, word-boundary matched; 'so' is not counted)
-  const FILLER_REGEX = /\b(you know|um|uh|like|basically|actually|erm)\b/gi;
-  const FILLER_KEYS = ["um", "uh", "like", "basically", "actually", "you know", "erm"];
+  // FILLER LIST: 20 fillers + speech-recognition variants (umm/uhh).
+  // Multi-word phrases match first. Ambiguous discourse words ('so', 'right')
+  // are deliberately not counted: they are usually meaningful, not filler.
+  const FILLER_REGEX = /\b(at the end of the day|you know|i mean|sort of|kind of|basically|actually|literally|honestly|obviously|anyway|u+m+|u+h+|e+r+m+|h+m+|a+h+|e+h+|er|like|well)\b/gi;
+  const FILLER_KEYS = ["um", "uh", "er", "erm", "ah", "eh", "hmm", "like", "basically", "actually", "literally", "honestly", "obviously", "anyway", "well", "you know", "i mean", "sort of", "kind of", "at the end of the day"];
+  function fillerKey(match) {
+    const w = match.toLowerCase();
+    if (/^u+m+$/.test(w)) return "um";
+    if (/^u+h+$/.test(w)) return "uh";
+    if (/^e+r+m+$/.test(w)) return "erm";
+    if (/^h+m+$/.test(w)) return "hmm";
+    if (/^a+h+$/.test(w)) return "ah";
+    if (/^e+h+$/.test(w)) return "eh";
+    return w;
+  }
+  // False-positive guards: 'like'/'well' are often meaningful English
+  // ("I would like to...", "doing well"), so only count them as filler
+  // when the surrounding words do not mark them as verb/adverb use.
+  function isRealFiller(text, match, offset) {
+    const w = match.toLowerCase();
+    if (w !== "like" && w !== "well") return true;
+    const before = text.slice(0, offset).toLowerCase().match(/[a-z']+/g) || [];
+    const after = text.slice(offset + match.length).toLowerCase().match(/[a-z']+/g) || [];
+    const prev = before.length ? before[before.length - 1] : "";
+    const next = after.length ? after[0] : "";
+    if (w === "like") {
+      const verbPrev = ["would", "could", "should", "i'd", "we'd", "you'd", "they'd", "i", "we", "you", "they", "he", "she", "it", "look", "looks", "feel", "feels", "sound", "sounds", "seem", "seems", "more", "most", "just", "really", "don't", "didn't", "doesn't"];
+      if (verbPrev.indexOf(prev) !== -1) return false;
+      if (next === "to") return false;
+      return true;
+    }
+    const adverbPrev = ["as", "doing", "very", "quite", "pretty", "so", "really", "feeling", "feel", "feels", "get", "got", "getting", "work", "works", "went", "goes", "going", "did", "does", "do", "is", "was", "are", "were", "be", "been"];
+    if (adverbPrev.indexOf(prev) !== -1) return false;
+    if (["done", "being", "known", "off"].indexOf(next) !== -1) return false;
+    return true;
+  }
 
   let secondsLeft = 60;
   let elapsedSeconds = 0;
@@ -603,7 +662,8 @@
     let match;
     const regex = new RegExp(FILLER_REGEX.source, 'gi');
     while ((match = regex.exec(text)) !== null) {
-      const word = match[0].toLowerCase();
+      if (!isRealFiller(text, match[0], match.index)) continue;
+      const word = fillerKey(match[0]);
       if (counts[word] !== undefined) {
         counts[word]++;
       }
@@ -634,7 +694,8 @@
 
     // Highlight fillers in transcript box
     if (text) {
-      const highlighted = text.replace(FILLER_REGEX, function(m) {
+      const highlighted = text.replace(FILLER_REGEX, function(m, group, offset, str) {
+        if (!isRealFiller(str, m, offset)) return m;
         return '<span class="filler-highlight">' + m + '</span>';
       });
       document.getElementById('live-transcript').innerHTML = highlighted;
@@ -721,7 +782,8 @@
     let match;
     const regex = new RegExp(FILLER_REGEX.source, 'gi');
     while ((match = regex.exec(transcript)) !== null) {
-      const word = match[0].toLowerCase();
+      if (!isRealFiller(transcript, match[0], match.index)) continue;
+      const word = fillerKey(match[0]);
       if (counts[word] !== undefined) counts[word]++;
       totalFillers++;
     }
